@@ -30,9 +30,9 @@ To join without a visit, fill in the [membership form](https://forms.cloud.micro
 
 ## Who's in the building
 
-Founders, designers, developers, media experts, digital nomads, engineers and the eventual vitamins nerd.
+Founders, designers, developers, media experts, digital nomads, engineers and the occasional vitamin nerd.
 
-Nik Adžič, Tomaž Eržen, Jerneja Gašpar, Laura Kopunovič, Mario Kranjec, Davorin Kuhar, Sandra Nemec, Aljaz Primožič, Tomaž Šiftar, Lea Turner, Kirk Zathej.
+Nik Adžič, Tomaž Eržen, Jerneja Gašpar, Laura Kopunovič, Mario Kranjec, Davorin Kuhar, Sandra Nemec, Aljaž Primožič, Tomaž Šiftar, Lea Turner, Kirk Zathej.
 
 ## What members are working on
 
