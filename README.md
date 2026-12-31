@@ -33,6 +33,8 @@ Search for `DRAFT` to find every one of them.
 - **Footer:** Murska Sobota address and logo text; Facebook + Instagram; links to Ljubljana and auroracoworking.com.
 - **New page:** "Coworking in Murska Sobota" (EN + SL), telling the story of Aurora's first space since 2015.
 - **Slovenian:** full homepage in Slovenian; reviewed by a Murska Sobota member before launch.
+- **Later:** say more about being pet friendly (FAQ line or the story page), e.g. a regular dog in the space.
+- **Check:** hero intro says "Tall desks", the space card says "Tall tables": pick one.
 
 ## The standard (same as Ljubljana)
 
