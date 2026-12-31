@@ -55,3 +55,7 @@ Commit and push to `main`; Cloudflare deploys automatically (Worker `aurora-ms`)
 ## Hosting
 
 Cloudflare Workers (static assets), connected to this repo. `wrangler.jsonc` is the config; `.assetsignore` lists repo files that aren't published. DNS for auroracoworking.com is on Cloudflare: at launch, add `ms.auroracoworking.com` as a custom domain on the Worker (after removing the old `ms` records that point to Carrd).
+
+## Slovenian page
+
+`sl/index.html` was built on 31 Dec 2026 as a mirror of `index.html` with `tools/build_sl.py` (a list of English → Slovenian lines). After members and the native-speaker review change the Slovenian, edit `sl/index.html` directly; the script is only a record of the first translation.
