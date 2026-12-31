@@ -7,3 +7,4 @@ wrangler.jsonc
 CLAUDE.md
 worker.js
 node_modules
+.wrangler
