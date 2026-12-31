@@ -1,7 +1,7 @@
 <!-- DRAFT: texts below are still from the Ljubljana site and will be rewritten for Murska Sobota. -->
 # Coworking Ljubljana · Aurora Coworking
 
-Co-working prostor na Železni cesti 14, 1. nadstropje, 1000 Ljubljana, nekaj minut od železniške in avtobusne postaje.
+Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota.
 
 - Dostop 24/7
 - Kabini za klice (Zürich, Wrocław) in sejni sobi (Bohinj do 10 oseb, Otočec)

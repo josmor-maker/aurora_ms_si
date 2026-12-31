@@ -3,7 +3,7 @@
 
 *Your home office away from home.*
 
-**Address:** Železna cesta 14, level 1, 1000 Ljubljana, Slovenia ([map](https://maps.app.goo.gl/CS66RaU6LTbjLimk7)). A short walk from the train and bus station.
+**Address:** Slovenska ulica 15, 9000 Murska Sobota, Slovenia ([map](https://maps.app.goo.gl/qom7uGYEJjHSwwdg9)).
 
 A coworking space run by the people who work in it. Desks by big windows, two call booths, two meeting rooms, a full fridge and coffee that's actually good. Open 24/7 for members.
 

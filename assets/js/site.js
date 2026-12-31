@@ -178,8 +178,8 @@
       "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aurora Coworking Ljubljana//First visit//EN", "BEGIN:VEVENT",
       `UID:${Date.now()}@ms.auroracoworking.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
       `DTSTART;TZID=Europe/Ljubljana:${day}T${s}`, `DTEND;TZID=Europe/Ljubljana:${day}T${e}`,
-      "SUMMARY:First visit at Aurora Coworking Ljubljana ☕", "LOCATION:Železna cesta 14\\, level 1\\, 1000 Ljubljana",
-      "DESCRIPTION:Coffee is on us. https://maps.app.goo.gl/CS66RaU6LTbjLimk7", "END:VEVENT", "END:VCALENDAR",
+      "SUMMARY:First visit at Aurora Coworking Murska Sobota ☕", "LOCATION:Slovenska ulica 15\\, 9000 Murska Sobota",
+      "DESCRIPTION:Coffee is on us. https://maps.app.goo.gl/qom7uGYEJjHSwwdg9", "END:VEVENT", "END:VCALENDAR",
     ];
     return "data:text/calendar;charset=utf-8," + encodeURIComponent(lines.join("\r\n"));
   }
