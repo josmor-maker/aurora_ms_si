@@ -9,15 +9,13 @@ A coworking space run by the people who work in it. Tall desks by the windows, a
 
 ## What's inside
 
+Every member gets the same things. No add-ons, no extras.
+
 - **Proper coffee:** espresso machine and grinder, free, included in every membership and in your first visit.
-- **Fridge & kitchen:** bring lunch, keep drinks cold.
-- **Desks by the windows:** fixed members leave their screens set up.
+- **Two fridges & a kitchenette:** bring lunch, keep drinks cold, warm it up in the microwave.
+- **Tall tables by the windows:** lots of daylight; bring your own screen if you like.
 - **24/7 access**, weekends included.
-- **Lounge:** a glass-walled corner room with sofas and a high table for lunch.
-- Also: printer, dishwasher, air conditioning, lots of daylight, community events on Meetup.
-
-Walking in: the call booths are on your left, the Bohinj meeting room on your right and the lounge straight ahead; the open floor opens up to the right along the windows, with Otočec at its far end.
-
+- Also: a small social space with a big table, space for member events, air conditioning, limited free parking, access from the street.
 
 ## Prices
 
