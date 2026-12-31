@@ -6,7 +6,7 @@ Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota.
 - Dostop 24/7
 - Brezplačna kava, kuhinjica z dvema hladilnikoma in mikrovalovno pečico
 - Visoke mize ob oknih, lahko prineseš svoj zaslon
-- Manjši družabni prostor z veliko mizo, prostor za dogodke članov, klimatska naprava, nekaj brezplačnih parkirnih mest, vhod z ulice
+- Manjši družabni prostor z veliko mizo, prostor za dogodke članov, klimatska naprava, nekaj brezplačnih parkirnih mest, vhod z ulice, hišni ljubljenčki so dobrodošli
 
 ## Cene (na mesec, + DDV)
 

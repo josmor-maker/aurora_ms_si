@@ -15,7 +15,7 @@ Every member gets the same things. No add-ons, no extras.
 - **Two fridges & a kitchenette:** bring lunch, keep drinks cold, warm it up in the microwave.
 - **Tall tables by the windows:** lots of daylight; bring your own screen if you like.
 - **24/7 access**, weekends included.
-- Also: a small social space with a big table, space for member events, air conditioning, limited free parking, access from the street.
+- Also: a small social space with a big table, space for member events, air conditioning, limited free parking, access from the street. Pet friendly.
 
 ## Prices
 
