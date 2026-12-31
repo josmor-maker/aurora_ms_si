@@ -1,7 +1,7 @@
 <!-- DRAFT: texts below are still from the Ljubljana site and will be rewritten for Murska Sobota. -->
 # Coworking Ljubljana · Aurora Coworking
 
-Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota.
+Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota, nasproti Mestne občine in ob evangeličanski cerkvi. 7 minut peš od avtobusne postaje, 11 minut od železniške. Vhod je neposredno z ulice.
 
 - Dostop 24/7
 - Brezplačna kava, kuhinjica z dvema hladilnikoma in mikrovalovno pečico

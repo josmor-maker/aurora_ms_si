@@ -3,9 +3,13 @@
 
 *Your home office away from home.*
 
-**Address:** Slovenska ulica 15, 9000 Murska Sobota, Slovenia ([map](https://maps.app.goo.gl/qom7uGYEJjHSwwdg9)).
+**Address:** Slovenska ulica 15, 9000 Murska Sobota, Slovenia ([map](https://maps.app.goo.gl/LpHrdNzEn3rioNaF7)).
 
 A coworking space run by the people who work in it. Tall tables by the windows, a kitchenette, a proper coffee machine and two fridges. Open 24/7 for members.
+
+## Getting here
+
+Across the street from the Municipality, next to the Evangelical Church, in the centre of Murska Sobota. 7 minutes on foot (500 m) from the bus station, 11 minutes (800 m) from the train station. The door is right on the street.
 
 ## What's inside
 

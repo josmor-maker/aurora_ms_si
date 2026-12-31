@@ -179,7 +179,7 @@
       `UID:${Date.now()}@ms.auroracoworking.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
       `DTSTART;TZID=Europe/Ljubljana:${day}T${s}`, `DTEND;TZID=Europe/Ljubljana:${day}T${e}`,
       "SUMMARY:First visit at Aurora Coworking Murska Sobota ☕", "LOCATION:Slovenska ulica 15\\, 9000 Murska Sobota",
-      "DESCRIPTION:Coffee is on us. https://maps.app.goo.gl/qom7uGYEJjHSwwdg9", "END:VEVENT", "END:VCALENDAR",
+      "DESCRIPTION:Coffee is on us. https://maps.app.goo.gl/LpHrdNzEn3rioNaF7", "END:VEVENT", "END:VCALENDAR",
     ];
     return "data:text/calendar;charset=utf-8," + encodeURIComponent(lines.join("\r\n"));
   }
