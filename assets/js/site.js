@@ -168,7 +168,7 @@
   function mailto(x) {
     const body = [
       `Name: ${x.name}`, `Phone: ${x.phone}`, x.email ? `Email: ${x.email}` : "",
-      `Day: ${prettyDate(x.date)}`, `Time: ${x.time}`, `Interested in: ${x.plan}`, x.work ? `Works on: ${x.work}` : "",
+      `Day: ${prettyDate(x.date)}`, `Time: ${x.time}`, x.work ? `Works on: ${x.work}` : "",
     ].filter(Boolean).join("\n");
     return `mailto:info@auroracoworking.com?subject=${encodeURIComponent("First visit: " + x.name)}&body=${encodeURIComponent(body)}`;
   }
@@ -191,8 +191,8 @@
       "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aurora Coworking Murska Sobota//First visit//EN", "BEGIN:VEVENT",
       `UID:${Date.now()}@ms.auroracoworking.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
       `DTSTART;TZID=Europe/Ljubljana:${day}T${s}`, `DTEND;TZID=Europe/Ljubljana:${day}T${e}`,
-      "SUMMARY:First visit at Aurora Coworking Murska Sobota ☕", "LOCATION:Slovenska ulica 15\\, 9000 Murska Sobota",
-      "DESCRIPTION:Coffee is on us. https://maps.app.goo.gl/LpHrdNzEn3rioNaF7", "END:VEVENT", "END:VCALENDAR",
+      lang === "sl" ? "SUMMARY:Prvi obisk v Aurora Coworking Murska Sobota ☕" : "SUMMARY:First visit at Aurora Coworking Murska Sobota ☕", "LOCATION:Slovenska ulica 15\\, 9000 Murska Sobota",
+      (lang === "sl" ? "DESCRIPTION:Kava je na nas. " : "DESCRIPTION:Coffee is on us. ") + "https://maps.app.goo.gl/LpHrdNzEn3rioNaF7", "END:VEVENT", "END:VCALENDAR",
     ];
     return "data:text/calendar;charset=utf-8," + encodeURIComponent(lines.join("\r\n"));
   }
