@@ -436,3 +436,10 @@ footer.site .social { display: flex; }
 @media (max-width: 860px) { .plans-ms { grid-template-columns: 1fr; } }
 .members .deco img { filter: none; border: 0; background: none; }
 .members a:not([href]) { cursor: default; }
+/* Murska Sobota community photos: portraits and landscapes at the same height */
+.photos-ms { grid-template-columns: 1fr 1.778fr 1fr 1.778fr 1fr; }
+.photos-ms .wide img { aspect-ratio: 4 / 3; }
+@media (max-width: 860px) {
+  .photos-ms { grid-template-columns: repeat(3, 1fr); grid-auto-flow: dense; }
+  .photos-ms .wide { grid-column: span 3; }
+}
