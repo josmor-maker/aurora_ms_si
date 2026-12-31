@@ -434,3 +434,5 @@ footer.site .social { display: flex; }
 .plans-ms { grid-template-columns: 1.3fr 1fr; align-items: stretch; }
 .plan.support .price { font-size: 2.4rem; }
 @media (max-width: 860px) { .plans-ms { grid-template-columns: 1fr; } }
+.members .deco img { filter: none; border: 0; background: none; }
+.members a:not([href]) { cursor: default; }
