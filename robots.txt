@@ -1,0 +1,4 @@
+# DRAFT: the whole site stays out of search engines until launch.
+# At launch, replace with: Allow: / and Disallow: /admin/  + the Sitemap line.
+User-agent: *
+Disallow: /

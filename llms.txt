@@ -1,0 +1,14 @@
+# Aurora Coworking Murska Sobota
+
+> DRAFT. This site is being built. Member-run coworking space at Slovenska ulica 15, 9000 Murska Sobota, Slovenia, part of Aurora Coworking and its first space (since 2015). Current information lives on https://www.auroracoworking.com until this site launches.
+
+## Pages
+
+- [Home](https://ms.auroracoworking.com/index.md)
+- [Slovenščina](https://ms.auroracoworking.com/sl/index.md)
+
+## Related
+
+- [Aurora Coworking network](https://www.auroracoworking.com)
+- [Aurora Coworking Ljubljana](https://lj.auroracoworking.com)
+- Contact: info@auroracoworking.com
