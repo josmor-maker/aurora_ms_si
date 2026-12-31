@@ -48,7 +48,7 @@ Nik Adžič, Tomaž Eržen, Jerneja Gašpar, Laura Kopunovič, Mario Kranjec, Da
 
 ## First visit
 
-Pick a day on [the booking form](https://ms.auroracoworking.com/#visit): a tour, a desk for the day, and the coffee is on us. Or email info@auroracoworking.com.
+Pick a day on [the booking form](https://ms.auroracoworking.com/#visit): a tour of the space, and the coffee is on us. Or email info@auroracoworking.com.
 
 ## FAQ
 
