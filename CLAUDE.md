@@ -19,8 +19,9 @@ This repo is the website for Aurora Coworking Murska Sobota. Every push to `main
 
 ## Leads
 
-- `LEADS_ENABLED` in `worker.js` stays `false` until Jose decides where Murska Sobota's leads are stored.
-- Never point this Worker at Ljubljana's leads table or Slack channel without that decision.
+- Decided (Jose, 31 Dec 2026): Murska Sobota's leads go into Ljubljana's Supabase table `public.leads` with `location = 'ms'`.
+- The database pings Slack #new_ms_visit through the Vault secret `slack_webhook_ms`. Never send MS leads to Ljubljana's channel.
+- Changes to the shared table or its functions affect Ljubljana's live form too: test both locations.
 
 ## Publishing
 

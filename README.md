@@ -12,15 +12,16 @@ Removed, because Murska Sobota doesn't have it (or not yet):
 - the Ljubljana search pages (spaces compared, hot desk, meeting room & call booths, digital nomads)
 - the members' room-calendars page (no meeting rooms or booths in Murska Sobota)
 - the Ljubljana partner logos (SiliconGardens, Kyuriosity)
-- the admin page and Supabase files (where Murska Sobota's leads will be stored is not decided yet)
+- the admin page and Supabase files: Murska Sobota's leads are stored in Ljubljana's table with location 'ms' and listed on Ljubljana's /admin/ page
 
 Draft-only settings, **to undo at launch**:
 
 - `<meta name="robots" content="noindex, nofollow">` on every page and `Disallow: /` in `robots.txt`
 - the dark "DRAFT" bar at the top of the home pages (EN + SL)
-- `LEADS_ENABLED = false` in `worker.js`: the visit form saves nothing and falls back to the visitor's email app
 
 Search for `DRAFT` to find every one of them.
+
+First-visit leads are saved since 31 Dec 2026, in Ljubljana's Supabase table with location `ms`. Slack #new_ms_visit gets them once the Vault secret `slack_webhook_ms` exists.
 
 ## To do for Murska Sobota (decided so far)
 

@@ -1,17 +1,17 @@
 // Cloudflare Worker for Aurora Coworking Murska Sobota: serves the static site and handles the first-visit form.
 // Cloudflare serves matching files first; this code only runs for URLs that match no file.
 //
-// DRAFT STATE: leads are NOT saved anywhere yet (LEADS_ENABLED = false). The form then answers "not saved" and the
-// page falls back to opening the visitor's email app, addressed to info@auroracoworking.com.
-// Where Murska Sobota's leads will live (its own Supabase project, or a "location" field in Ljubljana's) and which
-// Slack channel they go to is still to be decided. Until then this Worker must never write into Ljubljana's leads.
+// Leads: saved in the same Supabase table as Ljubljana's (project "AuroraCoworking", public.leads), with location = 'ms'.
+// Decided by Jose on 31 Dec 2026. The database sends Murska Sobota leads to Slack #new_ms_visit (Vault secret
+// "slack_webhook_ms"), never to Ljubljana's channel. All leads are listed on Ljubljana's /admin/ page, with a Location column.
+// If saving fails, the page falls back to opening the visitor's email app, addressed to info@auroracoworking.com.
 //
 // Optional email copy through Resend (https://resend.com). Set in Cloudflare (Workers > aurora-ms > Settings > Variables):
 //   RESEND_API_KEY  secret, from Resend
 //   VISIT_FROM      e.g. "Aurora Murska Sobota <visits@auroracoworking.com>" (the domain must be verified in Resend)
 //   VISIT_TO        where requests go, default info@auroracoworking.com
 
-const LEADS_ENABLED = false;
+const LEADS_ENABLED = true;
 
 const SUPABASE_URL = "https://zdobusptveanvadfrcdu.supabase.co";
 const SUPABASE_KEY = "sb_publishable_W4jGxUOLbXw2GIgHAKfJhw_BfxDjQtD";
@@ -47,6 +47,7 @@ async function firstVisit(request, env) {
   const v = {
     name: clean(d.name, 120), phone: clean(d.phone, 40), email: clean(d.email, 200),
     date: clean(d.date, 10), time: clean(d.time, 40), plan: clean(d.plan, 40), work: clean(d.work, 300), lang: clean(d.lang, 2), page: clean(d.page, 200),
+    location: "ms",
   };
   if (!v.name || v.phone.replace(/\D/g, "").length < 6) return json({ error: "name and phone required" }, 422);
   if (v.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email)) v.email = "";
