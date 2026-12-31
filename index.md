@@ -55,8 +55,7 @@ Pick a day on [the booking form](https://ms.auroracoworking.com/#visit): a tour 
 - **Can I see the space before joining?** Yes, book a first visit.
 - **How much does it cost?** Full membership is 90€ + VAT a month. Former members who moved away can stay on as Support Members for 25€ + VAT a month.
 - **Is it open at night and on weekends?** Yes, 24/7 for members.
-- **How do I book a booth or a meeting room?** Members book on a shared calendar; included in the membership.
-- **Who runs Aurora?** A self-sustaining, community-building initiative, part of the Aurora Coworking network (also in Murska Sobota).
+- **Who runs Aurora?** A self-sustaining, community-building initiative, not a real-estate business. The space is operated by Skrivnostni Otok d.o.o. so. p. Part of the Aurora Coworking network (also in Ljubljana).
 
 Contact: [info@auroracoworking.com](mailto:info@auroracoworking.com) · [LinkedIn](https://www.linkedin.com/company/98150111/) · [Meetup](https://www.meetup.com/aurora-coworking-ljubljana-events-4-incredipreneurs/) · [Instagram](https://www.instagram.com/auroracoworking)
 

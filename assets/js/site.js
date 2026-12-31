@@ -89,7 +89,19 @@
     sl: { day: ["ned", "pon", "tor", "sre", "čet", "pet", "sob"], name: "Prosimo, vpiši ime.", email: "E-naslov ni pravilen. Popravi ga ali pusti prazno.", phone: "Prosimo, vpiši telefonsko številko, da te lahko pokličemo.", date: "Izberi dan.", viaMail: "Odprl se je tvoj e-poštni program z izpolnjenim sporočilom. Klikni pošlji in potrdili bomo termin.", sending: "Pošiljam…" },
   }[lang];
 
-  // Next 10 weekdays, starting tomorrow.
+  // Slovenian public holidays (dela prosti dnevi): fixed dates plus Easter Monday.
+  const holiday = (x) => {
+    const md = `${x.getMonth() + 1}-${x.getDate()}`;
+    if (["1-1", "1-2", "2-8", "4-27", "5-1", "5-2", "6-25", "8-15", "10-31", "11-1", "12-25", "12-26"].includes(md)) return true;
+    const y = x.getFullYear(), a = y % 19, b = Math.floor(y / 100), c = y % 100, e = Math.floor(b / 4), f = b % 4;
+    const g = Math.floor((8 * b + 13) / 25), h = (19 * a + b - e - g + 15) % 30, i = Math.floor(c / 4), k = c % 4;
+    const l = (32 + 2 * f + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 19 * l) / 433);
+    const month = Math.floor((h + l - 7 * m + 90) / 25), day = (h + l - 7 * m + 33 * month + 19) % 32;
+    const monday = new Date(y, month - 1, day + 1, 12);
+    return x.getMonth() === monday.getMonth() && x.getDate() === monday.getDate();
+  };
+
+  // Next 10 working days (no weekends, no public holidays), starting tomorrow.
   const daysEl = form.querySelector("[data-days]");
   const pad = (n) => String(n).padStart(2, "0");
   const iso = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -98,7 +110,7 @@
   while (added < 10) {
     d.setDate(d.getDate() + 1);
     const wd = d.getDay();
-    if (wd === 0 || wd === 6) continue;
+    if (wd === 0 || wd === 6 || holiday(d)) continue;
     const label = document.createElement("label");
     label.className = "chip";
     label.innerHTML = `<input type="radio" name="date" value="${iso(d)}"${added === 0 ? " checked" : ""}><span>${T.day[wd]}<small>${d.getDate()}. ${d.getMonth() + 1}.</small></span>`;
