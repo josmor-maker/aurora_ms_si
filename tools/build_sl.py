@@ -7,7 +7,7 @@ FORM = 'https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kA
 COST = 'Polna članarina stane 90 € + DDV na mesec. Nekdanji člani, ki so se odselili, lahko ostanejo podporni člani za 25 € + DDV na mesec. Obe vključujeta dostop 24/7, kavo in kuhinjico.'
 SUPPORT = 'Nekdo, ki je bil polni član, se je odselil in še vedno želi podpirati prostor. Stane 25 € + DDV na mesec, pri nas pa lahko delaš 24/7, kadar si spet v mestu.'
 WHO = 'Aurora Coworking Murska Sobota je samovzdržna pobuda, ki gradi skupnost, in ne nepremičninski posel. Osredotočamo se na člane, ne na kvadratne metre. Prostor upravlja Skrivnostni Otok d.o.o. so. p. Je del mreže Aurora Coworking, ki deluje tudi v Ljubljani.'
-DESC = 'Co-working prostor, ki ga vodijo ljudje, ki v njem delajo. Visoke mize ob oknih, kuhinjica, pravi kavni aparat in dva hladilnika. Za člane odprto 24/7.'
+DESC = 'Coworking prostor, ki ga vodijo ljudje, ki v njem delajo. Visoke mize ob oknih, kuhinjica, pravi kavni aparat in dva hladilnika. Za člane odprto 24/7.'
 
 # --- the head and the search data -------------------------------------------------------------
 head_pairs = [
@@ -136,7 +136,7 @@ body_pairs = [
     ('<figcaption>We love to celebrate</figcaption>', '<figcaption>Radi praznujemo</figcaption>'),
     ('alt="A member smiling behind a plate of layered local cake"', 'alt="Nasmejan član za krožnikom domače plastne sladice"'),
     ('<figcaption>We love local sweets</figcaption>', '<figcaption>Radi imamo domače sladice</figcaption>'),
-    ('alt="Three members taking a selfie in the coworking space"', 'alt="Trije člani si v co-working prostoru delajo selfi"'),
+    ('alt="Three members taking a selfie in the coworking space"', 'alt="Trije člani si v coworking prostoru delajo selfi"'),
     ('<figcaption>We cultivate friendship</figcaption>', '<figcaption>Negujemo prijateljstvo</figcaption>'),
     ('alt="A &quot;Gremo na malico!&quot; sticker held up on Slovenska ulica, with the Aurora sign behind"', 'alt="Nalepka &quot;Gremo na malico!&quot; na Slovenski ulici, za njo napis Aurora"'),
     ('<figcaption>We get lunch together</figcaption>', '<figcaption>Skupaj gremo na malico</figcaption>'),

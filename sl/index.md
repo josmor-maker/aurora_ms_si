@@ -5,7 +5,7 @@
 
 **Naslov:** Slovenska ulica 15, 9000 Murska Sobota, Slovenija ([zemljevid](https://maps.app.goo.gl/LpHrdNzEn3rioNaF7)).
 
-Co-working prostor, ki ga vodijo ljudje, ki v njem delajo. Visoke mize ob oknih, kuhinjica, pravi kavni aparat in dva hladilnika. Za člane odprto 24/7.
+Coworking prostor, ki ga vodijo ljudje, ki v njem delajo. Visoke mize ob oknih, kuhinjica, pravi kavni aparat in dva hladilnika. Za člane odprto 24/7.
 
 ## Kako do nas
 
