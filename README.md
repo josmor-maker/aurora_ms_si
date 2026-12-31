@@ -36,6 +36,10 @@ First-visit leads are saved since 31 Dec 2026, in Ljubljana's Supabase table wit
 - **Slovenian:** full homepage in Slovenian; reviewed by a Murska Sobota member before launch.
 - **Later:** say more about being pet friendly (FAQ line or the story page), e.g. a regular dog in the space.
 
+## Membership requests
+
+The visit section has two tabs: "Book a visit" and "Become a member" (`#membership`). Membership requests go through `/api/membership` in `worker.js` to Supabase `public.membership_requests` (script: `supabase/05_membership_requests.sql` in the Ljubljana repo), ping #new_ms_visit with Jose tagged, and are listed on Ljubljana's /admin/ page. The tax ID and address are never sent to Slack.
+
 ## The standard (same as Ljubljana)
 
 - **Plain HTML and CSS.** No CMS, no framework, no build step.

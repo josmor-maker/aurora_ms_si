@@ -295,6 +295,17 @@ textarea { min-height: 5.5rem; resize: vertical; }
 .form-done .cup { font-size: 3rem; line-height: 1; }
 .form-done h3 { margin-top: .8rem; }
 
+/* Visit / membership tabs (shown by site.js; without JS both forms are on the page) */
+.tabs { display: flex; gap: .6rem; margin-bottom: 2.5rem; }
+.tabs[hidden], .tab-panel[hidden] { display: none; }
+.tabs button { font: 700 1rem/1.2 "Poppins", sans-serif; color: var(--ink); background: transparent; border: 2px solid var(--ink); border-radius: 999px; padding: .8rem 1.4rem; cursor: pointer; }
+.tabs button[aria-selected=true] { background: var(--ink); color: #fff; }
+.tabs button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.tab-panel + .tab-panel { margin-top: 3rem; }
+.tabs:not([hidden]) ~ .tab-panel { margin-top: 0; }
+.visit { scroll-margin-top: 4rem; }
+@media (max-width: 560px) { .tabs { margin-bottom: 1.75rem; } .tabs button { flex: 1; padding: .8rem .5rem; font-size: .92rem; } }
+
 /* FAQ */
 .faq { max-width: 50rem; margin: 0 auto; }
 .faq details { border-bottom: 2px solid var(--ink); }

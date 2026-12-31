@@ -81,6 +81,87 @@
     });
   }
 
+  // ---- Visit / membership tabs: #visit and #membership links open the matching tab ----
+  const tabs = document.querySelector(".tabs");
+  if (tabs) {
+    const buttons = [...tabs.querySelectorAll("[role=tab]")];
+    const select = (name) => {
+      buttons.forEach((b) => { const on = b.dataset.tab === name; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; });
+      document.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== name; });
+    };
+    document.querySelectorAll("[data-panel]").forEach((p) => { p.setAttribute("role", "tabpanel"); p.setAttribute("aria-labelledby", "tab-" + p.dataset.panel); });
+    tabs.hidden = false;
+    select("visit");
+    const section = document.getElementById("visit");
+    const open = (hash) => {
+      if (hash !== "#visit" && hash !== "#membership") return false;
+      select(hash.slice(1));
+      section.scrollIntoView();
+      return true;
+    };
+    buttons.forEach((b, i) => {
+      b.addEventListener("click", () => select(b.dataset.tab));
+      b.addEventListener("keydown", (e) => {
+        const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: buttons.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        const next = buttons[(to + buttons.length) % buttons.length];
+        select(next.dataset.tab); next.focus();
+      });
+    });
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href$="#visit"], a[href$="#membership"]');
+      if (a && a.pathname === location.pathname && !e.defaultPrevented && open(a.hash)) { e.preventDefault(); history.pushState(null, "", a.hash); }
+    });
+    addEventListener("popstate", () => open(location.hash));
+    addEventListener("hashchange", () => open(location.hash));
+    open(location.hash);
+  }
+
+  // ---- Membership request form ----
+  const mform = document.getElementById("membership-form");
+  if (mform) {
+    const sl = document.documentElement.lang === "sl";
+    const M = sl
+      ? { name: "Prosimo, vpiši ime in priimek.", company: "Prosimo, vpiši ime podjetja.", tax_id: "Prosimo, vpiši davčno številko.", address: "Prosimo, vpiši naslov podjetja.", email: "Prosimo, vpiši veljaven e-naslov.", phone: "Prosimo, vpiši mobilno številko, da ti lahko pošljemo SMS.", link: "Prosimo, dodaj svoj LinkedIn profil ali spletno stran.", sending: "Pošiljam…", viaMail: "Odprl se je tvoj e-poštni program z izpolnjeno prošnjo. Klikni pošlji in oglasili se ti bomo." }
+      : { name: "Please tell us your name.", company: "Please add your company name.", tax_id: "Please add your tax ID.", address: "Please add your company address.", email: "Please add a valid email address.", phone: "Please add a mobile number so we can text you.", link: "Please add your LinkedIn profile or website.", sending: "Sending…", viaMail: "Your email app opened with the request filled in. Press send and we will get back to you." };
+    const valid = {
+      name: (v) => v, company: (v) => v, tax_id: (v) => v, address: (v) => v,
+      email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),
+      phone: (v) => v.replace(/\D/g, "").length >= 6,
+      link: (v) => /^\S+\.\S{2,}$/.test(v),
+    };
+    const merr = mform.querySelector(".form-error"), mbtn = mform.querySelector("button[type=submit]");
+    mform.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      merr.textContent = "";
+      const x = Object.fromEntries([...new FormData(mform)].map(([k, v]) => [k, v.trim()]));
+      for (const k of Object.keys(valid)) if (!valid[k](x[k])) { merr.textContent = M[k]; mform.elements[k].focus(); return; }
+      x.lang = sl ? "sl" : "en";
+      x.page = location.pathname;
+      const label = mbtn.textContent;
+      mbtn.disabled = true; mbtn.textContent = M.sending;
+      let viaMail = false;
+      try {
+        const res = await fetch(mform.action, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(x) });
+        if (!res.ok) throw new Error(String(res.status));
+      } catch {
+        // Not saved (or offline): hand the request to the visitor's email app.
+        viaMail = true;
+        const body = [["Membership", x.membership], ["Name", x.name], ["Company", x.company], ["Tax ID", x.tax_id], ["Address", x.address], ["Email", x.email], ["Phone", x.phone], ["LinkedIn or website", x.link], ["Notes", x.notes]]
+          .filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join("\n");
+        location.href = `mailto:info@auroracoworking.com?subject=${encodeURIComponent("Membership request, Murska Sobota: " + x.name)}&body=${encodeURIComponent(body)}`;
+      }
+      mbtn.disabled = false; mbtn.textContent = label;
+      mform.querySelector("[data-step=form]").hidden = true;
+      const ok = mform.querySelector("[data-step=done]");
+      ok.hidden = false;
+      if (viaMail) ok.querySelector("p").textContent = M.viaMail;
+      ok.focus({ preventScroll: true });
+      mform.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+
   // ---- First-visit form ----
   const form = document.getElementById("visit-form");
   if (!form) return;

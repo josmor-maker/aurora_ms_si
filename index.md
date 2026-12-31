@@ -30,7 +30,7 @@ One membership. Everything included. Pick any free spot when you come in.
 | Full Member | 90€ + VAT a month | Freelancers, remote workers and anyone who works better with people around. Any free spot, 24/7 access, coffee, two fridges & a kitchenette, social space and member events. Bring your own screen. |
 | Support Member | 25€ + VAT a month | Only for former Full Members who moved away: keep supporting the space and use it, with 24/7 access, whenever you're back in town. |
 
-To join without a visit, fill in the [membership form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u).
+To join without a visit, send a [membership request](https://ms.auroracoworking.com/#membership): membership type, name, company name, tax ID, address, email, mobile phone, LinkedIn or website, and notes if you like. We then contact you by email, LinkedIn or SMS to schedule an onboarding call.
 
 ## Who's in the building
 

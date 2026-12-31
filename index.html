@@ -190,7 +190,7 @@
           <p class="note" style="margin:auto 0 0">Only for people who were Full Members.</p>
         </article>
       </div>
-      <p class="center note" style="margin-top:2rem">Prices without VAT (DDV). Ready to join without a visit? <a class="link" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u">Fill in the membership form</a>.</p>
+      <p class="center note" style="margin-top:2rem">Prices without VAT (DDV). Ready to join without a visit? <a class="link" href="#membership">Request your membership</a>.</p>
     </div>
   </section>
 
@@ -305,7 +305,11 @@
   </section>
 
   <section class="visit" id="visit">
-    <div class="wrap visit-grid">
+    <div class="wrap tabs" role="tablist" aria-label="Visit or membership" hidden>
+      <button type="button" role="tab" id="tab-visit" aria-controls="visit-panel" data-tab="visit">Book a visit</button>
+      <button type="button" role="tab" id="tab-membership" aria-controls="membership" data-tab="membership">Become a member</button>
+    </div>
+    <div class="wrap visit-grid tab-panel" id="visit-panel" data-panel="visit">
       <div>
         <p class="eyebrow">First visit</p>
         <h2>Come by. The coffee is on us.</h2>
@@ -350,6 +354,53 @@
             <li><a class="btn small" data-ics download="aurora-first-visit.ics" href="#">Add to calendar</a></li>
             <li><a class="btn small ghost" href="https://maps.app.goo.gl/LpHrdNzEn3rioNaF7">Directions</a></li>
           </ul>
+        </div>
+      </form>
+    </div>
+    <div class="wrap visit-grid tab-panel" id="membership" data-panel="membership">
+      <div>
+        <p class="eyebrow">Membership</p>
+        <h2>Ready to join? Start here.</h2>
+        <p class="lead">Send us your details and we'll set up a short onboarding call. Nothing to sign or pay yet.</p>
+        <ol class="steps">
+          <li><b>1</b><span>You send the form.</span></li>
+          <li><b>2</b><span>We contact you by email, LinkedIn or SMS to schedule an onboarding call.</span></li>
+          <li><b>3</b><span>We talk, answer your questions and get you started.</span></li>
+        </ol>
+        <img class="visit-art" src="/assets/img/illustrations/desk.webp" alt="Illustration of a desk by the window with two screens and plants" width="720" height="720" loading="lazy">
+      </div>
+      <form class="form" id="membership-form" action="/api/membership" method="post" novalidate>
+        <div data-step="form">
+          <h3>Request your membership</h3>
+          <fieldset class="field">
+            <legend>Which membership?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="membership" value="Full Member" checked><span>Full Member<small>90€ / month</small></span></label>
+              <label class="chip"><input type="radio" name="membership" value="Support Member"><span>Support Member<small>25€ / month</small></span></label>
+            </div>
+            <p class="note" style="margin:.6rem 0 0">Prices without VAT (DDV). Support Member is only for former Full Members.</p>
+          </fieldset>
+          <div class="field"><label for="m-name">Your name</label><input id="m-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+          <div class="row">
+            <div class="field"><label for="m-company">Company name</label><input id="m-company" name="company" type="text" autocomplete="organization" maxlength="200" required></div>
+            <div class="field"><label for="m-tax">Tax ID</label><input id="m-tax" name="tax_id" type="text" maxlength="40" required></div>
+          </div>
+          <div class="field"><label for="m-address">Company address</label><input id="m-address" name="address" type="text" autocomplete="street-address" maxlength="300" placeholder="Street, postcode, city, country" required></div>
+          <div class="row">
+            <div class="field"><label for="m-email">Email</label><input id="m-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+            <div class="field"><label for="m-phone">Mobile phone</label><input id="m-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" required></div>
+          </div>
+          <div class="field"><label for="m-link">LinkedIn or website</label><input id="m-link" name="link" type="text" inputmode="url" autocapitalize="off" autocomplete="url" maxlength="300" placeholder="linkedin.com/in/…" required></div>
+          <div class="field"><label for="m-notes">Notes <span class="opt">(optional)</span></label><textarea id="m-notes" name="notes" rows="3" maxlength="1000"></textarea></div>
+          <label class="hp" aria-hidden="true">Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label>
+          <button class="btn dark" type="submit">Request membership</button>
+          <p class="form-error" role="alert"></p>
+          <p class="note" style="margin:.5rem 0 0">We'll contact you by email, LinkedIn or SMS to schedule an onboarding call. We only use your details to arrange your membership. <a class="link" href="/privacy/">Privacy notice</a></p>
+        </div>
+        <div data-step="done" class="form-done" tabindex="-1" hidden>
+          <div class="cup" aria-hidden="true">☕</div>
+          <h3>Thanks, we got it!</h3>
+          <p>We'll contact you by email, LinkedIn or SMS to schedule your onboarding call.</p>
         </div>
       </form>
     </div>

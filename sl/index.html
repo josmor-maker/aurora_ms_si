@@ -191,7 +191,7 @@
           <p class="note" style="margin:auto 0 0">Samo za nekdanje polne člane.</p>
         </article>
       </div>
-      <p class="center note" style="margin-top:2rem">Cene so brez DDV. Bi se včlanil brez obiska? <a class="link" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u">Izpolni obrazec za članstvo</a>.</p>
+      <p class="center note" style="margin-top:2rem">Cene so brez DDV. Bi se včlanil brez obiska? <a class="link" href="#membership">Oddaj prošnjo za članstvo</a>.</p>
     </div>
   </section>
 
@@ -306,7 +306,11 @@
   </section>
 
   <section class="visit" id="visit">
-    <div class="wrap visit-grid">
+    <div class="wrap tabs" role="tablist" aria-label="Obisk ali članstvo" hidden>
+      <button type="button" role="tab" id="tab-visit" aria-controls="visit-panel" data-tab="visit">Prvi obisk</button>
+      <button type="button" role="tab" id="tab-membership" aria-controls="membership" data-tab="membership">Postani član</button>
+    </div>
+    <div class="wrap visit-grid tab-panel" id="visit-panel" data-panel="visit">
       <div>
         <p class="eyebrow">Prvi obisk</p>
         <h2>Pridi na obisk. Kava je na nas.</h2>
@@ -351,6 +355,53 @@
             <li><a class="btn small" data-ics download="aurora-first-visit.ics" href="#">Dodaj v koledar</a></li>
             <li><a class="btn small ghost" href="https://maps.app.goo.gl/LpHrdNzEn3rioNaF7">Navodila za pot</a></li>
           </ul>
+        </div>
+      </form>
+    </div>
+    <div class="wrap visit-grid tab-panel" id="membership" data-panel="membership">
+      <div>
+        <p class="eyebrow">Članstvo</p>
+        <h2>Bi se nam pridružil? Začni tukaj.</h2>
+        <p class="lead">Pošlji nam podatke in dogovorili se bomo za kratek uvodni klic. Zaenkrat ničesar ne podpišeš in ne plačaš.</p>
+        <ol class="steps">
+          <li><b>1</b><span>Pošlješ obrazec.</span></li>
+          <li><b>2</b><span>Po e-pošti, LinkedInu ali SMS-u se dogovorimo za uvodni klic.</span></li>
+          <li><b>3</b><span>Pogovorimo se, odgovorimo na vprašanja in lahko začneš.</span></li>
+        </ol>
+        <img class="visit-art" src="/assets/img/illustrations/desk.webp" alt="Ilustracija mize ob oknu z dvema zaslonoma in rastlinami" width="720" height="720" loading="lazy">
+      </div>
+      <form class="form" id="membership-form" action="/api/membership" method="post" novalidate>
+        <div data-step="form">
+          <h3>Oddaj prošnjo za članstvo</h3>
+          <fieldset class="field">
+            <legend>Katero članstvo?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="membership" value="Full Member" checked><span>Polni član<small>90 € / mesec</small></span></label>
+              <label class="chip"><input type="radio" name="membership" value="Support Member"><span>Podporni član<small>25 € / mesec</small></span></label>
+            </div>
+            <p class="note" style="margin:.6rem 0 0">Cene so brez DDV. Podporno članstvo je samo za nekdanje polne člane.</p>
+          </fieldset>
+          <div class="field"><label for="m-name">Ime in priimek</label><input id="m-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+          <div class="row">
+            <div class="field"><label for="m-company">Ime podjetja</label><input id="m-company" name="company" type="text" autocomplete="organization" maxlength="200" required></div>
+            <div class="field"><label for="m-tax">Davčna številka</label><input id="m-tax" name="tax_id" type="text" maxlength="40" required></div>
+          </div>
+          <div class="field"><label for="m-address">Naslov podjetja</label><input id="m-address" name="address" type="text" autocomplete="street-address" maxlength="300" placeholder="Ulica, poštna številka, kraj, država" required></div>
+          <div class="row">
+            <div class="field"><label for="m-email">E-naslov</label><input id="m-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+            <div class="field"><label for="m-phone">Mobilni telefon</label><input id="m-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" required></div>
+          </div>
+          <div class="field"><label for="m-link">LinkedIn ali spletna stran</label><input id="m-link" name="link" type="text" inputmode="url" autocapitalize="off" autocomplete="url" maxlength="300" placeholder="linkedin.com/in/…" required></div>
+          <div class="field"><label for="m-notes">Opombe <span class="opt">(neobvezno)</span></label><textarea id="m-notes" name="notes" rows="3" maxlength="1000"></textarea></div>
+          <label class="hp" aria-hidden="true">Pusti prazno <input name="company_website" tabindex="-1" autocomplete="off"></label>
+          <button class="btn dark" type="submit">Pošlji prošnjo</button>
+          <p class="form-error" role="alert"></p>
+          <p class="note" style="margin:.5rem 0 0">Za uvodni klic se dogovorimo po e-pošti, LinkedInu ali SMS-u. Podatke uporabimo samo za ureditev članstva. <a class="link" href="/sl/zasebnost/">Varstvo zasebnosti</a></p>
+        </div>
+        <div data-step="done" class="form-done" tabindex="-1" hidden>
+          <div class="cup" aria-hidden="true">☕</div>
+          <h3>Hvala, prejeli smo!</h3>
+          <p>Oglasimo se ti po e-pošti, LinkedInu ali SMS-u, da se dogovorimo za uvodni klic.</p>
         </div>
       </form>
     </div>

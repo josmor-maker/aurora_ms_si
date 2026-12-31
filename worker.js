@@ -6,7 +6,10 @@
 // "slack_webhook_ms"), never to Ljubljana's channel. All leads are listed on Ljubljana's /admin/ page, with a Location column.
 // If saving fails, the page falls back to opening the visitor's email app, addressed to info@auroracoworking.com.
 //
-// Optional email copy through Resend (https://resend.com). Set in Cloudflare (Workers > aurora-ms > Settings > Variables):
+// Membership requests (the second tab) go to public.membership_requests through submit_membership, see
+// supabase/05_membership_requests.sql in the Ljubljana repo. Same Slack channel, with Jose tagged.
+//
+// Optional email copy (visits only) through Resend (https://resend.com). Set in Cloudflare (Workers > aurora-ms > Settings > Variables):
 //   RESEND_API_KEY  secret, from Resend
 //   VISIT_FROM      e.g. "Aurora Murska Sobota <visits@auroracoworking.com>" (the domain must be verified in Resend)
 //   VISIT_TO        where requests go, default info@auroracoworking.com
@@ -30,6 +33,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/first-visit") return firstVisit(request, env);
+    if (url.pathname === "/api/membership") return membership(request, env);
 
     const res = await env.ASSETS.fetch(request);
     if (res.status !== 404) return res;
@@ -82,4 +86,25 @@ async function firstVisit(request, env) {
 
   if (!saved && !mailed) return json({ error: "not saved" }, 502); // the page then falls back to the visitor's email app
   return json({ ok: true });
+}
+
+async function membership(request, env) {
+  if (request.method !== "POST") return json({ error: "method" }, 405);
+  let d;
+  try { d = await request.json(); } catch { return json({ error: "bad json" }, 400); }
+  if (!d || typeof d !== "object") return json({ error: "bad json" }, 400);
+  if (d.company_website) return json({ ok: true }); // honeypot: pretend it worked
+
+  const v = {
+    membership: d.membership === "Support Member" ? "Support Member" : "Full Member",
+    name: clean(d.name, 120), company: clean(d.company, 200), tax_id: clean(d.tax_id, 40), address: clean(d.address, 300),
+    email: clean(d.email, 200), phone: clean(d.phone, 40), link: clean(d.link, 300), notes: clean(d.notes, 1000),
+    lang: clean(d.lang, 2), page: clean(d.page, 200), location: "ms",
+  };
+  if (!v.name || !v.company || !v.tax_id || !v.address || !/^\S+\.\S{2,}$/.test(v.link)
+    || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email) || v.phone.replace(/\D/g, "").length < 6) return json({ error: "missing or invalid fields" }, 422);
+
+  let saved = false;
+  try { saved = (await rpc(env, "submit_membership", { p: v })).ok; } catch {}
+  return saved ? json({ ok: true }) : json({ error: "not saved" }, 502); // the page then falls back to the visitor's email app
 }

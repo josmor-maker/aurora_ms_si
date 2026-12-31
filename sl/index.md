@@ -30,7 +30,7 @@ Ena članarina. Vse vključeno. Ko prideš, izberi katerokoli prosto mesto.
 | Polni član | 90 € + DDV na mesec | Za frilancerje, ljudi, ki delajo na daljavo, in vse, ki jim delo gre bolje od rok med ljudmi. Katerokoli prosto mesto, dostop 24/7, kava, dva hladilnika in kuhinjica, družabni prostor in dogodki članov. Prinesi svoj zaslon. |
 | Podporni član | 25 € + DDV na mesec | Samo za nekdanje polne člane, ki so se odselili: še naprej podpirajo prostor in ga uporabljajo, z dostopom 24/7, kadar so spet v mestu. |
 
-Brez obiska se lahko včlaniš prek [obrazca za članstvo](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u).
+Brez obiska se lahko včlaniš tako, da oddaš [prošnjo za članstvo](https://ms.auroracoworking.com/sl/#membership): vrsta članstva, ime in priimek, ime podjetja, davčna številka, naslov, e-naslov, mobilni telefon, LinkedIn ali spletna stran in po želji opombe. Nato se po e-pošti, LinkedInu ali SMS-u dogovorimo za uvodni klic.
 
 ## Kdo je v hiši
 
