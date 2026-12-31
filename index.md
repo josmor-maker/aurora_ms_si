@@ -19,12 +19,14 @@ Every member gets the same things. No add-ons, no extras.
 
 ## Prices
 
+One membership. Everything included. Pick any free spot when you come in.
+
 | Membership | Price | For whom |
 |---|---|---|
-| Flex | 120€ + VAT a month | Any free desk, any day. For freelancers and founders with a changing schedule. |
-| Fixed | 180€ + VAT a month | Your own desk; leave your monitors and gear. |
+| Full Member | 90€ + VAT a month | Freelancers, remote workers and anyone who works better with people around. Any free spot, 24/7 access, coffee, two fridges & a kitchenette, social space and member events. Bring your own screen. |
+| Support Member | 25€ + VAT a month | Only for former Full Members who moved away: keep supporting the space and use it, with 24/7 access, whenever you're back in town. |
 
-Both include 24/7 access, call booths, meeting rooms, coffee, kitchen and community events. To join without a visit, fill in the [membership form](https://forms.office.com/e/ndv7CxrEqY).
+To join without a visit, fill in the [membership form](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u).
 
 ## Who's in the building
 
@@ -45,7 +47,7 @@ Pick a day on [the booking form](https://ms.auroracoworking.com/#visit): a tour,
 ## FAQ
 
 - **Can I see the space before joining?** Yes, book a first visit.
-- **How much does it cost?** Flex 120€ + VAT a month, Fixed 180€ + VAT a month.
+- **How much does it cost?** Full membership is 90€ + VAT a month. Former members who moved away can stay on as Support Members for 25€ + VAT a month.
 - **Is it open at night and on weekends?** Yes, 24/7 for members.
 - **How do I book a booth or a meeting room?** Members book on a shared calendar; included in the membership.
 - **Who runs Aurora?** A self-sustaining, community-building initiative, part of the Aurora Coworking network (also in Murska Sobota).

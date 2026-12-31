@@ -29,7 +29,7 @@ Search for `DRAFT` to find every one of them.
 - **Prices:** one membership, not two.
 - **Members:** Murska Sobota photos (from the Carrd export); "What members are working on" stays, with Murska Sobota projects.
 - **Location:** new text and a new illustration; four photos of the Murska Sobota space.
-- **Visit form:** remove "booths" and the Flex/Fixed choice; skip public holidays; Murska Sobota's own Slack channel.
+- **Visit form:** remove "booths"; skip public holidays; Murska Sobota's own Slack channel.
 - **Footer:** Murska Sobota address and logo text; Facebook + Instagram; links to Ljubljana and auroracoworking.com.
 - **New page:** "Coworking in Murska Sobota" (EN + SL), telling the story of Aurora's first space since 2015.
 - **Slovenian:** full homepage in Slovenian; reviewed by a Murska Sobota member before launch.

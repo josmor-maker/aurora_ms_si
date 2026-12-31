@@ -2,6 +2,12 @@
 
 > DRAFT. This site is being built. Member-run coworking space at Slovenska ulica 15, 9000 Murska Sobota, Slovenia, part of Aurora Coworking and its first space (since 2015). Current information lives on https://www.auroracoworking.com until this site launches.
 
+## Prices
+
+- Full Member: 90€ + VAT a month (any free spot, 24/7 access)
+- Support Member: 25€ + VAT a month, only for former Full Members who moved away
+- Membership form: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u
+
 ## Pages
 
 - [Home](https://ms.auroracoworking.com/index.md)

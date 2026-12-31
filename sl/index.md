@@ -10,9 +10,9 @@ Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota.
 
 ## Cene (na mesec, + DDV)
 
-- Flex: 120 €, katerakoli prosta miza
-- Fiksna miza: 180 €
+- Polni član: 90 €, katerokoli prosto mesto, dostop 24/7
+- Podporni član: 25 €, samo za nekdanje polne člane, ki so se odselili; prostor lahko uporabljajo, ko so spet v mestu
 
 Prvi obisk (kava je na nas): https://ms.auroracoworking.com/sl/#visit
-Obrazec za članstvo: https://forms.office.com/e/ndv7CxrEqY
+Obrazec za članstvo: https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u
 Kontakt: info@auroracoworking.com

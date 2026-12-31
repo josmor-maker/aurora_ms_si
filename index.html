@@ -35,7 +35,7 @@
       "email": "info@auroracoworking.com",
       "image": ["https://ms.auroracoworking.com/assets/img/space/space-3.jpg", "https://ms.auroracoworking.com/assets/img/space/space-2.jpg"],
       "logo": "https://ms.auroracoworking.com/assets/img/aurora-logo.jpg",
-      "priceRange": "120€–180€ per month + VAT",
+      "priceRange": "25€–90€ per month + VAT",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Slovenska ulica 15",
@@ -53,8 +53,8 @@
         { "@type": "LocationFeatureSpecification", "name": "Kitchen with fridge", "value": true }
       ],
       "makesOffer": [
-        { "@type": "Offer", "name": "Flex membership", "price": "120", "priceCurrency": "EUR", "description": "Any free desk, 24/7 access, meeting rooms and booths. Price per month, VAT not included." },
-        { "@type": "Offer", "name": "Fixed membership", "price": "180", "priceCurrency": "EUR", "description": "Your own desk, leave your screens, 24/7 access, meeting rooms and booths. Price per month, VAT not included." }
+        { "@type": "Offer", "name": "Full Member", "price": "90", "priceCurrency": "EUR", "description": "Any free spot, 24/7 access, coffee, kitchenette, social space and member events. Price per month, VAT not included." },
+        { "@type": "Offer", "name": "Support Member", "price": "25", "priceCurrency": "EUR", "description": "For former Full Members: use the space when visiting, 24/7 access. Price per month, VAT not included." }
       ],
       "parentOrganization": { "@type": "Organization", "name": "Aurora Coworking", "url": "https://www.auroracoworking.com" },
       "sameAs": [
@@ -67,7 +67,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Can I see the space before joining?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Book a first visit with the form on this page. A member shows you around, and the coffee is on us." } },
-        { "@type": "Question", "name": "How much does coworking in Ljubljana cost at Aurora?", "acceptedAnswer": { "@type": "Answer", "text": "Flex membership is 120€ + VAT a month and a fixed desk is 180€ + VAT a month. Both include 24/7 access, the call booths, the meeting rooms, coffee and the kitchen." } },
+        { "@type": "Question", "name": "How much does coworking in Murska Sobota cost at Aurora?", "acceptedAnswer": { "@type": "Answer", "text": "Full membership is 90€ + VAT a month. Former members who moved away can stay on as Support Members for 25€ + VAT a month. Both include 24/7 access, coffee and the kitchenette." } },
         { "@type": "Question", "name": "Where is Aurora Coworking Murska Sobota?", "acceptedAnswer": { "@type": "Answer", "text": "Slovenska ulica 15, 9000 Murska Sobota, Slovenia." } },
         { "@type": "Question", "name": "Is the space open at night and on weekends?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Members have access 24 hours a day, 7 days a week." } },
         { "@type": "Question", "name": "Can I take calls and hold meetings?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. There are two one-person call booths (Zürich and Wrocław) and two meeting rooms (Bohinj, for up to 10 people, and Otočec). Members book them on a shared calendar." } }
@@ -159,39 +159,38 @@
     <div class="wrap">
       <div class="section-head center reveal">
         <p class="eyebrow">Prices</p>
-        <h2>Two memberships. Same perks.</h2>
-        <p class="lead" style="margin:0 auto">Pick a desk that's yours, or any free desk when you come in. Everything else is the same for everyone.</p>
+        <h2>One membership. Everything included.</h2>
+        <p class="lead" style="margin:0 auto">Pick any free spot when you come in. Every member gets the same things.</p>
       </div>
-      <div class="plans">
-        <article class="plan reveal">
-          <h3>Flex</h3>
-          <p>For freelancers and founders with a changing schedule.</p>
-          <p class="price">120€ <small>/ month + VAT</small></p>
-          <ul>
-            <li>Any free desk, any day</li>
-            <li>24/7 access</li>
-            <li>Call booths &amp; meeting rooms</li>
-            <li>Free coffee, kitchen &amp; fridge</li>
-            <li>Community events</li>
-          </ul>
-          <a class="btn ghost" href="#visit" data-plan="flex">Try it first</a>
-        </article>
+      <div class="plans plans-ms">
         <article class="plan featured reveal">
-          <span class="flag">Your own spot</span>
-          <h3>Fixed</h3>
-          <p>For people who want their own desk and their own screens.</p>
-          <p class="price">180€ <small>/ month + VAT</small></p>
+          <h3>Full Member</h3>
+          <p>For freelancers, remote workers and anyone who works better with people around.</p>
+          <p class="price">90€ <small>/ month + VAT</small></p>
           <ul>
-            <li>Your own desk, always set up</li>
-            <li>Leave your monitors &amp; gear</li>
+            <li>Any free spot, any day</li>
             <li>24/7 access</li>
-            <li>Call booths &amp; meeting rooms</li>
-            <li>Free coffee, kitchen &amp; fridge</li>
+            <li>Free coffee, two fridges &amp; a kitchenette</li>
+            <li>Social space &amp; member events</li>
+            <li>Bring your own screen</li>
           </ul>
-          <a class="btn" href="#visit" data-plan="fixed">Try it first</a>
+          <a class="btn dark" href="#visit" data-plan="full">Try it first</a>
+        </article>
+        <article class="plan support reveal">
+          <span class="flag">For former members</span>
+          <h3>Support Member</h3>
+          <p>Moved away, but still one of us? Keep supporting the space, and work from here whenever you're back in town.</p>
+          <p class="price">25€ <small>/ month + VAT</small></p>
+          <ul>
+            <li>Use the space when you visit</li>
+            <li>24/7 access, like everyone</li>
+            <li>Stay part of the community</li>
+            <li>Keep Aurora going</li>
+          </ul>
+          <p class="note" style="margin:auto 0 0">Only for people who were Full Members.</p>
         </article>
       </div>
-      <p class="center note" style="margin-top:2rem">Prices without VAT (DDV). Ready to join without a visit? <a class="link" href="https://forms.office.com/e/ndv7CxrEqY">Fill in the membership form</a>.</p>
+      <p class="center note" style="margin-top:2rem">Prices without VAT (DDV). Ready to join without a visit? <a class="link" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tpejibd5PkuU8kAQ2uIXLrJv-EePheRJta7aDIBSXTNUNFk4SklIWFJaVUM5U1UxWERXSUZWVTU1Ry4u">Fill in the membership form</a>.</p>
     </div>
   </section>
 
@@ -338,14 +337,6 @@
               <label class="chip"><input type="radio" name="time" value="Whole day"><span>Whole day<small>work from here</small></span></label>
             </div>
           </fieldset>
-          <fieldset class="field">
-            <legend>Interested in</legend>
-            <div class="chips">
-              <label class="chip"><input type="radio" name="plan" value="Flex"><span>Flex</span></label>
-              <label class="chip"><input type="radio" name="plan" value="Fixed desk"><span>Fixed desk</span></label>
-              <label class="chip"><input type="radio" name="plan" value="Not sure yet" checked><span>Not sure yet</span></label>
-            </div>
-          </fieldset>
           <div class="field"><label for="v-what">What do you work on? <span class="opt">(optional)</span></label><input id="v-what" name="work" type="text" placeholder="e.g. freelance designer, startup, remote for a company abroad"></div>
           <label class="hp" aria-hidden="true">Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label>
           <button class="btn dark" type="submit">Book my visit ☕</button>
@@ -370,8 +361,8 @@
       <div class="section-head center reveal"><p class="eyebrow">Questions</p><h2>Good to know</h2></div>
       <div class="faq">
         <details><summary>Can I see the space before joining?</summary><p>Yes, and we'd like you to. <a class="link" href="#visit">Book a first visit</a>: a member shows you around, you can work from a desk for the day, and the coffee is on us.</p></details>
-        <details><summary>How much does it cost?</summary><p>Flex is 120€ + VAT a month, a fixed desk is 180€ + VAT a month. Both include 24/7 access, the call booths, the meeting rooms, coffee and the kitchen.</p></details>
-        <details><summary>What's the difference between Flex and Fixed?</summary><p>With Flex you sit at any free desk when you come in. With Fixed the desk is yours: leave your monitors, keyboard and plants set up. Everything else is the same.</p></details>
+        <details><summary>How much does it cost?</summary><p>Full membership is 90€ + VAT a month. Former members who moved away can stay on as Support Members for 25€ + VAT a month. Both include 24/7 access, coffee and the kitchenette.</p></details>
+        <details><summary>What is a Support Member?</summary><p>Someone who was a Full Member, moved away, and still wants to keep the space going. It's 25€ + VAT a month, and you can work from here, 24/7, whenever you're back in town.</p></details>
         <details><summary>Is it really open at night and on weekends?</summary><p>Yes. Members have access 24 hours a day, 7 days a week.</p></details>
         <details><summary>How do I book a booth or a meeting room?</summary><p>Members book the Zürich and Wrocław booths and the Bohinj and Otočec meeting rooms on a shared calendar. It's included in the membership.</p></details>
         <details><summary>Who runs Aurora?</summary><p>Aurora Coworking Ljubljana is a self-sustaining, community-building initiative, not a real-estate business. We focus on members, not square metres. It's part of the Aurora Coworking network, also in Murska Sobota.</p></details>
