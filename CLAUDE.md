@@ -12,6 +12,7 @@ This repo is the website for Aurora Coworking Murska Sobota. Every push to `main
 - Plain HTML/CSS only. No frameworks, build steps, CMS, trackers or external scripts/fonts. Assets stay self-hosted in `assets/`.
 - Every content change goes into both `index.html` and `index.md` (and the Slovenian pair in `sl/`), and into the JSON-LD block and `llms.txt` when it touches the address, contact details, prices or links.
 - Keep Aurora's look: yellow and navy, Merriweather Sans / Poppins / Inter.
+- Write in the house style described in `STYLE.md` (taken from the Ljubljana site).
 - Use Jose's wording when he gives it. If you propose new wording, show it to him before publishing.
 - Never use the word "entrepreneurial".
 - Slovenian texts must be reviewed by a native speaker from Murska Sobota before launch.
