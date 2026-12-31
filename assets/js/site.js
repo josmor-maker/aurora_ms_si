@@ -1,4 +1,4 @@
-// Aurora Coworking Ljubljana: small page behaviours (no framework, no build).
+// Aurora Coworking Murska Sobota: small page behaviours (no framework, no build).
 (() => {
   // Nav border once the page scrolls.
   const nav = document.querySelector(".nav");
@@ -25,7 +25,8 @@
     const hubIndex = items.findIndex((li) => li.classList.contains("hub"));
     honey.classList.add("honey");
     const layout = () => {
-      const w = honey.parentElement.clientWidth;
+      const ps = getComputedStyle(honey.parentElement);
+      const w = honey.parentElement.clientWidth - parseFloat(ps.paddingLeft) - parseFloat(ps.paddingRight);
       // Row lengths alternate so every row sits half a step off the one above; the hub lands in the centre either way.
       const rows = w >= 640 ? [4, 5, 4] : [3, 2, 3, 2, 3];
       const gap = w >= 640 ? 16 : 10;
@@ -182,12 +183,12 @@
     form.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
-  // A calendar file for the visit (local time, Ljubljana).
+  // A calendar file for the visit (local time, Europe/Ljubljana time zone).
   function ics(x) {
     const day = x.date.replace(/-/g, "");
     const [s, e] = /After|popold/i.test(x.time) ? ["130000", "150000"] : /Whole|cel/i.test(x.time) ? ["090000", "170000"] : ["093000", "113000"];
     const lines = [
-      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aurora Coworking Ljubljana//First visit//EN", "BEGIN:VEVENT",
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aurora Coworking Murska Sobota//First visit//EN", "BEGIN:VEVENT",
       `UID:${Date.now()}@ms.auroracoworking.com`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
       `DTSTART;TZID=Europe/Ljubljana:${day}T${s}`, `DTEND;TZID=Europe/Ljubljana:${day}T${e}`,
       "SUMMARY:First visit at Aurora Coworking Murska Sobota ☕", "LOCATION:Slovenska ulica 15\\, 9000 Murska Sobota",

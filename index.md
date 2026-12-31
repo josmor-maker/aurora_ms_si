@@ -1,4 +1,4 @@
-<!-- DRAFT: texts below are still from the Ljubljana site and will be rewritten for Murska Sobota. -->
+<!-- DRAFT: Murska Sobota site in progress. -->
 # Aurora Coworking Murska Sobota
 
 *Your home office away from home.*
@@ -54,12 +54,11 @@ Pick a day on [the booking form](https://ms.auroracoworking.com/#visit): a tour 
 
 - **Can I see the space before joining?** Yes, book a first visit.
 - **How much does it cost?** Full membership is 90€ + VAT a month. Former members who moved away can stay on as Support Members for 25€ + VAT a month.
+- **What is a Support Member?** Someone who was a Full Member, moved away, and still wants to keep the space going. 25€ + VAT a month, and you can work from here, 24/7, whenever you're back in town.
 - **Is it open at night and on weekends?** Yes, 24/7 for members.
 - **Who runs Aurora?** A self-sustaining, community-building initiative, not a real-estate business. The space is operated by Skrivnostni Otok d.o.o. so. p. Part of the Aurora Coworking network (also in Ljubljana).
 
 Contact: [info@auroracoworking.com](mailto:info@auroracoworking.com) · [LinkedIn](https://www.linkedin.com/company/98150111/) · [Meetup](https://www.meetup.com/aurora-coworking-ljubljana-events-4-incredipreneurs/) · [Instagram](https://www.instagram.com/auroracoworking)
-
-Special thanks: [SiliconGardens](https://silicongardens.com) and [Kyuriosity Ventures](https://kyuriosity.com).
 
 ---
 

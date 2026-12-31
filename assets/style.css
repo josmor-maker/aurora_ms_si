@@ -443,3 +443,4 @@ footer.site .social { display: flex; }
   .photos-ms { grid-template-columns: repeat(3, 1fr); grid-auto-flow: dense; }
   .photos-ms .wide { grid-column: span 3; }
 }
+@media (max-width: 400px) { .prose th, .prose td { padding: .55rem .6rem; font-size: .88rem; } .prose th { font-size: .78rem; } }
