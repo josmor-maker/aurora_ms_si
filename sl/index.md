@@ -4,7 +4,6 @@
 Co-working prostor na Slovenski ulici 15, 9000 Murska Sobota.
 
 - Dostop 24/7
-- Kabini za klice (Zürich, Wrocław) in sejni sobi (Bohinj do 10 oseb, Otočec)
 - Brezplačna kava, kuhinja s hladilnikom
 
 ## Cene (na mesec, + DDV)

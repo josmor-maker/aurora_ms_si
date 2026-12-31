@@ -9,8 +9,6 @@ A coworking space run by the people who work in it. Tall desks by the windows, a
 
 ## What's inside
 
-- **Call booths Zürich & Wrocław:** two soundproof one-person booths for calls and video meetings.
-- **Meeting rooms Bohinj & Otočec:** glass-walled rooms; Bohinj seats 10 around an oak table with a screen, projector, whiteboard and flipchart; Otočec is a smaller frosted-glass room. Free for members.
 - **Proper coffee:** espresso machine and grinder, free, included in every membership and in your first visit.
 - **Fridge & kitchen:** bring lunch, keep drinks cold.
 - **Desks by the windows:** fixed members leave their screens set up.
