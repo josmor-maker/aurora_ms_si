@@ -286,7 +286,7 @@ textarea { min-height: 5.5rem; resize: vertical; }
 .chip input:checked + span { background: var(--ink); color: #fff; box-shadow: 3px 3px 0 var(--gold); }
 .chip input:focus-visible + span { outline: 3px solid var(--gold); outline-offset: 2px; }
 .chip input:disabled + span { opacity: .35; }
-.days { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.days { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; }
 .days .chip span { width: 100%; }
 .hp { position: absolute; left: -9999px; }
 .form .btn { width: 100%; margin-top: .5rem; font-size: 1.05rem; padding: 1.15rem; }
@@ -423,3 +423,9 @@ footer.site .social { display: flex; }
 .prose .table-wide table { min-width: 44rem; }
 .prose tr.us td { background: var(--sun-soft); }
 @media (max-width: 560px) { .prose .table-wide { --tw: calc(100vw - 2rem); } }
+
+/* Grid children may shrink below their content width (prevents the visit form overflowing on small phones). */
+.visit-grid > * { min-width: 0; }
+/* Keep short phrases on one line, except on the smallest screens. */
+.nw { white-space: nowrap; }
+@media (max-width: 359px) { .nw { white-space: normal; } }

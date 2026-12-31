@@ -1,11 +1,11 @@
 <!-- DRAFT: texts below are still from the Ljubljana site and will be rewritten for Murska Sobota. -->
-# Aurora Coworking Ljubljana
+# Aurora Coworking Murska Sobota
 
 *Your home office away from home.*
 
 **Address:** Slovenska ulica 15, 9000 Murska Sobota, Slovenia ([map](https://maps.app.goo.gl/qom7uGYEJjHSwwdg9)).
 
-A coworking space run by the people who work in it. Desks by big windows, two call booths, two meeting rooms, a full fridge and coffee that's actually good. Open 24/7 for members.
+A coworking space run by the people who work in it. Tall desks by the windows, a kitchenette, a proper coffee machine and two fridges. Open 24/7 for members.
 
 ## What's inside
 
