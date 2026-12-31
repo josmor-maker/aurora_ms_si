@@ -27,7 +27,7 @@ Search for `DRAFT` to find every one of them.
 - **Hero:** Murska Sobota texts and address; the round badge needs a "MURSKA SOBOTA" version (illustration).
 - **The space:** cards for tall tables, seats by the windows, proper coffee, fridge & kitchen, day and night. No call booths, no meeting rooms. Coffee, fridge and 24/7 illustrations can be reused; tall tables (and maybe window seats) are new.
 - **Prices:** one membership, not two.
-- **Members:** Murska Sobota photos (from the Carrd export); "What members are working on" stays, with Murska Sobota projects.
+- **Members:** done. "What members are working on" still shows Ljubljana projects: Jose is collecting the Murska Sobota ones from members.
 - **Location:** new text and a new illustration; four photos of the Murska Sobota space.
 - **Visit form:** remove "booths"; skip public holidays; Murska Sobota's own Slack channel.
 - **Footer:** Murska Sobota address and logo text; Facebook + Instagram; links to Ljubljana and auroracoworking.com.
