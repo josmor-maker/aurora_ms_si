@@ -5,7 +5,7 @@
 
 **Address:** Slovenska ulica 15, 9000 Murska Sobota, Slovenia ([map](https://maps.app.goo.gl/qom7uGYEJjHSwwdg9)).
 
-A coworking space run by the people who work in it. Tall desks by the windows, a kitchenette, a proper coffee machine and two fridges. Open 24/7 for members.
+A coworking space run by the people who work in it. Tall tables by the windows, a kitchenette, a proper coffee machine and two fridges. Open 24/7 for members.
 
 ## What's inside
 
